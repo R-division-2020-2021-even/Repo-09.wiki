@@ -23,9 +23,8 @@ sources:
 
 
 ## 4.The Components and sub-components for Our Project:
-|S.No.|Components Used|Mechanism/principles identified|Source|
-
-|-----|----------------|--------------------------------|-------|
+|S.No.|Components Used|Mechanism|principles identified|Source|
+|-----|---------------|---------|---------------------|------|
 |1.|Conveyer Belt|A conveyor belt works by using two motorized pulleys that loop over a long stretch of thick, durable material. When motors in the pulleys operate at the same speed and spin in the same direction, the belt moves between the two.
 
 If objects are particularly heavy or bulky — or if the conveyor belt is carrying them for a long distance or duration — rollers may be placed on the sides of the conveyor belt for support.|https://www.semcor.net|
