@@ -30,7 +30,9 @@ sources:
 |3.|Led Indicator|When forward voltage is applied, electrons conbine with holes at the p-n junction and disappear. At this time, an electron transits from higher energy state to lower state and the excess energy is released as a light.|https://www.fiberlabs.com|
 |4.|Rack/Dispenser/tray|A conveyor belt works by using two motorized pulleys that loop over a long stretch of thick, durable material.|https://www.semcor.net|
 |5.|Load the Media|pipes|---|
-|6.|Indicate on/off of Machine|sensor/Led's|A sensor is a device that responds to some type of the input from the environment such as heat, light, motion, temperature, pressure and moisture.|https://www.elprocus.com/|
-7.
+|6.|sensor/Led's|A sensor is a device that responds to some type of the input from the environment such as heat, light, motion, temperature, pressure and moisture.|https://www.elprocus.com/|
+|7.|Container|......|......|
+
+
 
 
