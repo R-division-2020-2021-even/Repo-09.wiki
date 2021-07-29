@@ -11,7 +11,7 @@ https://github.com/R-division-2020-2021-even/Repo-09/blob/408f1ca59cf396f6449952
 ### Media and indication:
 https://github.com/R-division-2020-2021-even/Repo-09/blob/408f1ca59cf396f6449952fddd0af138b7faaab5/Media%20and%20indication.iam
 ### Media container:
-
+https://github.com/R-division-2020-2021-even/Repo-09/blob/408f1ca59cf396f6449952fddd0af138b7faaab5/Media%20container.ipt
 ### Peristaltic pump:
 
 ### Petri plate holder:
