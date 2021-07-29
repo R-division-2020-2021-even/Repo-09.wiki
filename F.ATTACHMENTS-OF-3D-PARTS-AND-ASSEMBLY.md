@@ -3,7 +3,7 @@ https://github.com/R-division-2020-2021-even/Repo-09/blob/408f1ca59cf396f6449952
 ### Piston:
 https://github.com/R-division-2020-2021-even/Repo-09/blob/408f1ca59cf396f6449952fddd0af138b7faaab5/actuator.ipt
 ### Base plate cone:
-
+https://github.com/R-division-2020-2021-even/Repo-09/blob/408f1ca59cf396f6449952fddd0af138b7faaab5/base%20plate%20cone%20(Dagmawi%20Gebreselasse's%20conflicted%20copy%202015-10-23).ipt
 ### Base:
 
 ### Component box:
