@@ -1,6 +1,6 @@
 ## 3.FLOWCHART
 ### Handle Petri plate
-![](https://github.com/R-division-2020-2021-even/Repo-09/blob/ea8f1f6ce174176211f45d3804bd2c75b3023803/Wiki%20images/Screenshot%20(288).png)
+![](https://github.com/R-division-2020-2021-even/Repo-09/blob/ff90ca67beb2c3c7c50a9b63b09e1d5effc06ecf/Wiki%20images/Screenshot%20(306).png)
 ### Handle Media
 ![](https://github.com/R-division-2020-2021-even/Repo-09/blob/9ee0f88d54be715db743644217512ff5071bd927/Wiki%20images/Screenshot%20(304).png)
 ### Complete Flowchart
